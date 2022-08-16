@@ -1,4 +1,4 @@
-Welcome to the Digital Library Federation Assessment Interest Group, Metadata Working Group's (DLF MAWG) documentation website.
+Welcome to the Digital Library Federation Assessment Interest Group, Metadata Working Group's (DLF MAWG) documentation site.
  
 Here, you can learn more about:
 
